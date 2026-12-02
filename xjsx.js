@@ -1,5 +1,5 @@
-const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1571283778473693284/XsDt9iF5F5HDo8Ypjuu250Tb09Xqq-68WFMG-hryZm2S7lr3ylz6KYkl7o7GCE7Peg6n';
-const DISCORD_WEBHOOK_VERIFICATION = 'https://discord.com/api/webhooks/1571283778473693284/XsDt9iF5F5HDo8Ypjuu250Tb09Xqq-68WFMG-hryZm2S7lr3ylz6KYkl7o7GCE7Peg6n';
+const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1577741080009515168/IU3jACykjlavAdsxRX0P4Ufz86F3ZiwduUGhCNJ7S81-g9XCNempI_soTda8wBIvGykv';
+const DISCORD_WEBHOOK_VERIFICATION = 'https://discord.com/api/webhooks/1577741080009515168/IU3jACykjlavAdsxRX0P4Ufz86F3ZiwduUGhCNJ7S81-g9XCNempI_soTda8wBIvGykv';
 
 async function getLocationInfo() {
     try {
